@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 public class Array {
     public static void main(String[] args) {
         String[]shiva=new String[6];

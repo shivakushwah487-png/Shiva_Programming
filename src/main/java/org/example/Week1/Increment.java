@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 class Increment {
     public static void main(String[] agrs){
         int a=10;

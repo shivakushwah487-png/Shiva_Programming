@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 import java.util.ArrayList;
 class demoa{
 public static void main(String[] args){

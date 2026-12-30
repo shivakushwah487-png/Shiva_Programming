@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 class  Ternary{
 public static void main(String[] args){
 int count=5;

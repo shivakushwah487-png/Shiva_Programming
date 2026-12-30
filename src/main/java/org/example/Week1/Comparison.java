@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 import java.util.Scanner;
 
 public class Comparison{

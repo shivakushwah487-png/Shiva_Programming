@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 class and{
 public static void main(String[] args){
 int number =6;

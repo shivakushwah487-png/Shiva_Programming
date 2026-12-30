@@ -1,3 +1,4 @@
+package org.example.Week1;
 
 class Switch {
     public static void main(String[] args)

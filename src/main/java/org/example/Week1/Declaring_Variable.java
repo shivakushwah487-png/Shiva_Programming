@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 class Declaring_Variable {
     public static void main(String[] args){
         

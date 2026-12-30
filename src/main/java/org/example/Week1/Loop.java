@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 class Loop {
     public static void main(String args[])
     {

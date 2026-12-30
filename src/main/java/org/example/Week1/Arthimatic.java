@@ -1,3 +1,5 @@
+package org.example.Week1;
+
 public class Arthimatic {
         public static void main(String[] args) {
             int a = 10;
